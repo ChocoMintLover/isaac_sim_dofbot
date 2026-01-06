@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual env
+.venv/
+venv/
+ENV/
+.env/
+
+# Build/artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Isaac/Omniverse cache
+.cache/
+.omni/
+.omniverse/
+
+# Nucleus local cache
+isaac-sim-cache/
+
+# Temp
+*.tmp
+*.swp
+./IsaacLab
